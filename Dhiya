@@ -27,3 +27,26 @@ resultat = multiplication_matrices(A, B)
 print("Le résultat de la multiplication des matrices A et B est :")
 for ligne in resultat:
     print(ligne)
+
+# Changement apporté
+
+import numpy as np
+
+# Définir les matrices
+C = np.array([[1, 2], [3, 4], [5, 6]])
+D = np.array([[5, 6], [7, 8]])
+
+# Multiplier les matrices
+resultat2 = np.dot(C, D)
+
+# Afficher le résultat
+print("Le résultat de la multiplication des matrices C et D avec NumPy est :")
+print(resultat2)
+
+# Vérification
+resultat = resultat1 - resultat2
+print("Vérification du résultat des deux méthodes :")
+print(resultat)
+
+
+
