@@ -1,0 +1,52 @@
+# Fonction pour multiplier deux matrices
+def multiplication_matrices(A, B):
+    # Vérifier si les dimensions des matrices sont compatibles
+    if len(A[0]) != len(B):
+        raise ValueError("Les matrices ne peuvent pas être multipliées: le nombre de colonnes de A doit être égal au nombre de lignes de B.")
+    
+    # Créer une matrice résultat avec les dimensions appropriées
+    result = [[0 for _ in range(len(B[0]))] for _ in range(len(A))]
+
+    # Multiplication des matrices
+    for i in range(len(A)):  # Parcours des lignes de la matrice A
+        for j in range(len(B[0])):  # Parcours des colonnes de la matrice B
+            for k in range(len(B)):  # Parcours des éléments de la ligne de A et de la colonne de B
+                result[i][j] += A[i][k] * B[k][j]
+    
+    return result
+
+# Exemple d'utilisation
+A = [ [1, 2], [3, 4], [5, 6] ]
+
+B = [ [5, 6], [7, 8] ]
+
+# Appel de la fonction de multiplication
+resultat = multiplication_matrices(A, B)
+
+# Affichage du résultat
+print("Le résultat de la multiplication des matrices A et B est :")
+for ligne in resultat:
+    print(ligne)
+
+# Changement apporté
+
+import numpy as np
+
+# Définir les matrices
+C = np.array([[1, 2], [3, 4], [5, 6]])
+D = np.array([[5, 6], [7, 8]])
+
+# Multiplier les matrices
+resultat2 = np.dot(C, D)
+
+# Afficher le résultat
+print("Le résultat de la multiplication des matrices C et D avec NumPy est :")
+print(resultat2)
+
+# Vérification
+resultat = resultat1 - resultat2
+print("Vérification du résultat des deux méthodes :")
+print(resultat)
+
+
+
