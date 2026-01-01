@@ -4,7 +4,9 @@ print("Résultats de la première partie\n")
 a=12
 b=6
 print("Résults :", a, b, a+b, a-b, a*b/2, a**b/a**4)
-
+# Changement apporté à la première partie
+c=24
+print("Résults :", a, b, c, a+b+c, c-a-b, c/a+b, c/(a+b), c/a*b, a**b/a**4)
 # Deuxième partie ============================================================
 
 print("\nRésultats de la deuxième partie\n")
